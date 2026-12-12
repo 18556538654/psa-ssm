@@ -1,0 +1,7 @@
+Manuscript source, sections 2 and 4. SHA-256 c4a70fa552223aacaaed5370d2b3b64c9d007759b70da88cf7ce7f721f40bc68.
+
+NumPy 2.4.3. Copyright NumPy Developers and contributors. The distribution provides BSD-3-Clause and additional bundled-component terms.
+SciPy 1.17.1. Copyright 2001–2002 Enthought, Inc., 2003–present SciPy Developers. BSD-3-Clause and component-specific notices in the installed distribution.
+PyTorch 2.11.0. BSD-3-Clause and notices for separately attributed components in the distribution.
+OmegaConf 2.3.0. BSD-3-Clause. PyYAML 6.0.3. MIT.
+scikit-learn 1.8.0. BSD-3-Clause.

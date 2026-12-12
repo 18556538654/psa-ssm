@@ -1,0 +1,26 @@
+protocol:
+  labelled: 0.15
+  imputations: 20
+  bootstrap: 1000
+  landmark_months: 12
+  horizons: [12, 24, 60]
+  nominal: 0.90
+  action_threshold: 0.20
+  specificity: 0.90
+engineering:
+  seed: 314
+  width: 32
+  depth: 2
+  rate_ends: [12, 24, 36, 48, 60]
+  learning_rate: 0.002
+  weight_decay: 0.001
+  clip_norm: 2.0
+  batch_size: 32
+  pretrain_epochs: 2
+  fit_epochs: 3
+  calibration_fraction: 0.20
+  later_accrual: false
+  threads: 1
+  device: cpu
+  model: selective
+  ablation: full

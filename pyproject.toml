@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prostate-surveillance-landmarks"
+version = "0.1.0"
+description = "Longitudinal analysis of grade reclassification during prostate cancer surveillance"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+where = ["code"]
+include = ["surveillance*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["code"]
+testpaths = ["code/checks"]
+addopts = "-p no:cacheprovider"
+
+[tool.isort]
+profile = "black"
+
+[tool.mypy]
+strict = true

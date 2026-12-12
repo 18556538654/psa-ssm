@@ -1,0 +1,15 @@
+repos:
+  - repo: local
+    hooks:
+      - id: surveillance-lint
+        name: Surveillance source checks
+        entry: python -m ruff check --no-cache code
+        language: system
+        pass_filenames: false
+        types: [python]
+      - id: surveillance-tests
+        name: Landmark and competing-event checks
+        entry: python -m pytest -q
+        language: system
+        pass_filenames: false
+        types: [python]
